@@ -1,0 +1,17 @@
+/runs/
+/reports/
+__pycache__/
+.venv/
+.env*
+.copernicusmarine/
+.vscode/
+.idea/
+*.nc
+*.joblib
+*.part
+*.pyc
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db

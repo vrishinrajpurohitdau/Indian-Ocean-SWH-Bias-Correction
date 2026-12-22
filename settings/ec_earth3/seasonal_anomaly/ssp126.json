@@ -1,0 +1,49 @@
+{
+  "RF": {
+    "randomforestregressor__max_depth": 6,
+    "randomforestregressor__max_features": 0.7,
+    "randomforestregressor__min_samples_leaf": 2,
+    "randomforestregressor__n_estimators": 364
+  },
+  "XGBoost": {
+    "xgbregressor__colsample_bytree": 0.7,
+    "xgbregressor__learning_rate": 0.02,
+    "xgbregressor__max_depth": 3,
+    "xgbregressor__n_estimators": 482,
+    "xgbregressor__reg_lambda": 0.7148510793512985,
+    "xgbregressor__subsample": 0.7
+  },
+  "LightGBM": {
+    "lgbmregressor__colsample_bytree": 0.7,
+    "lgbmregressor__learning_rate": 0.02,
+    "lgbmregressor__max_depth": 8,
+    "lgbmregressor__n_estimators": 386,
+    "lgbmregressor__num_leaves": 64,
+    "lgbmregressor__subsample": 0.9
+  },
+  "MLP": {
+    "mlpregressor__alpha": 0.009256818992066877,
+    "mlpregressor__batch_size": 32,
+    "mlpregressor__hidden_layer_sizes": [
+      64,
+      64,
+      32
+    ],
+    "mlpregressor__learning_rate_init": 0.001
+  },
+  "Polynomial": {
+    "polynomialfeatures__degree": 4,
+    "ridge__alpha": 9.25681899206688
+  },
+  "Ridge": {
+    "ridge__alpha": 75.7947995334801
+  },
+  "Lasso": {
+    "lasso__alpha": 0.015702970884055395
+  },
+  "UNet": {
+    "base": 32,
+    "lr": 0.001,
+    "epochs": 60
+  }
+}
